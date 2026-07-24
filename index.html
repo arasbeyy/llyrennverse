@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oyuncu Eşleştirme Platformu</title>
+    
+    <!-- TARAYICI SEKMESİ VE ADRES ÇUBUĞU LOGOSU (FAVICON) -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Live Socket Bağlantısı -->
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <h1>Oyun İçin Arkadaş Arıyorsan Doğru Yerdesin!</h1>
+    
+    <p>Sana en uygun takım arkadaşını bul!</p>
+    
+    <div>
+        <label for="oyuncuAdi">Oyuncu Adı:</label>
+        <input type="text" id="oyuncuAdi" placeholder="Adını gir...">
+    </div>
+    
+    <div>
+        <label for="oyunSecimi">Oyun ve Kategori Seç:</label>
+        <select id="oyunSecimi">
+            <option value="Minecraft">Minecraft</option>
+            <option value="Roblox">Roblox</option>
+            <option value="Valorant">Valorant</option>
+            <option value="CS:GO">CS:GO</option>
+        </select>
+    </div>
+
+    <button id="eslesmeButonu">Eşleşme Bul</button>
+
+    <div id="sonuc"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

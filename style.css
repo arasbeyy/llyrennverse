@@ -1,0 +1,120 @@
+/* Sayfanın genel yapısı ve arka plan */
+body {
+    background-image: url('arkaplan.png'); /* Senin seçtiğin görseli buraya koyduk */
+    background-size: cover; /* Resmi tüm ekrana yayar */
+    background-position: center; /* Resmi ortalar */
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Başlık ayarları (Glow/Parlama efekti eklendi) */
+h1 {
+    color: #00f2fe;
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(0, 242, 254, 0.7); /* Mavi parlama */
+}
+
+/* Eşleşme Bul butonu ayarları (Neon ve fütüristik) */
+button {
+    background: transparent; /* Arka planı şeffaf yaptık */
+    color: #00f2fe;
+    border: 2px solid #00f2fe; /* Mavi neon çerçeve */
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.5); /* Hafif parlama */
+}
+
+/* Fareyle butonun üzerine gelindiğindeki efekt */
+button:hover {
+    background-color: #00f2fe; /* Butonun içi mavi dolar */
+    color: #1a1a2e;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 1); /* Parlama artar */
+/* Eşleşme alanının konumu */
+#sonuc {
+    margin-top: 25px;
+    min-height: 80px; /* Yüklenirken sayfa boyutunun zıplamasını önler */
+}
+
+/* Eşleşen oyuncu kartı stili */
+.oyuncu-karti {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid #00f2fe;
+    padding: 15px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 242, 254, 0.4);
+    text-align: center;
+    animation: belirme 0.4s ease;
+}
+
+/* Kartın yumuşakça belirme animasyonu */
+@keyframes belirme {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Seçim Kutusu Konteyneri */
+.secim-kutusu {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.secim-kutusu label {
+    color: #a0e9ff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Dropdown (Açılır Menü) Stili */
+select {
+    background: rgba(10, 15, 30, 0.85);
+    color: #00f2fe;
+    border: 2px solid #00f2fe;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    outline: none;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+    transition: all 0.3s ease;
+}
+
+select:focus {
+    box-shadow: 0 0 18px rgba(0, 242, 254, 0.8);
+}
+
+/* Menü İçi Seçeneklerin Arka Planı */
+option, optgroup {
+    background-color: #1a1a2e;
+    color: #ffffff;
+
+    /* İsim Giriş Kutusu Stili */
+input[type="text"] {
+    background: rgba(10, 15, 30, 0.85);
+    color: #00f2fe;
+    border: 2px solid #00f2fe;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 6px;
+    outline: none;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 242, 254, 0.3);
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+    box-shadow: 0 0 18px rgba(0, 242, 254, 0.8);
+}
